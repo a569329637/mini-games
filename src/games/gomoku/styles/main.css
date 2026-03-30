@@ -1,0 +1,130 @@
+/**
+ * 五子棋游戏样式
+ */
+
+.container {
+  text-align: center;
+  padding: 20px;
+}
+
+.game-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.game-info {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.current-player {
+  background: var(--card-bg);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  color: var(--text-primary);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.game-stats-inline {
+  background: var(--card-bg);
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.message {
+  margin-top: 20px;
+  font-size: 1.5rem;
+  color: var(--message-text);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+  min-height: 40px;
+}
+
+.btn {
+  background: var(--btn-primary);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+.btn:hover {
+  background: var(--btn-primary-hover);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary);
+}
+
+.btn-secondary:hover {
+  background: var(--btn-secondary-hover);
+}
+
+.btn-warning {
+  background: var(--btn-warning);
+}
+
+.btn-warning:hover {
+  background: var(--btn-warning-hover);
+}
+
+.btn-warning:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+@media screen and (max-width: 400px) {
+  .container {
+    padding: 8px;
+  }
+
+  .game-info {
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .current-player {
+    padding: 6px 10px;
+    font-size: 0.85rem;
+  }
+
+  .btn {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .message {
+    font-size: 1rem;
+    margin-top: 10px;
+  }
+}
+
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  .container {
+    padding: 5px 10px;
+  }
+
+  .game-info {
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+
+  .message {
+    font-size: 1.1rem;
+    margin-top: 10px;
+  }
+}

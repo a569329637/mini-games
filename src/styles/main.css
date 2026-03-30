@@ -1,0 +1,176 @@
+/**
+ * 小游戏合集全局样式
+ */
+
+/* CSS 变量 */
+:root {
+  --cell-size: 40px;
+  --piece-size: 34px;
+  --board-padding: 10px;
+
+  /* 亮色主题 */
+  --bg-gradient-start: #667eea;
+  --bg-gradient-end: #764ba2;
+  --text-primary: #333;
+  --text-secondary: #555;
+  --text-muted: #666;
+  --card-bg: rgba(255, 255, 255, 0.95);
+  --card-shadow: rgba(0, 0, 0, 0.3);
+  --board-bg: #dcb35c;
+  --board-line: #8b7355;
+  --border-color: #eee;
+  --btn-primary: #4caf50;
+  --btn-primary-hover: #45a049;
+  --btn-secondary: #2196f3;
+  --btn-secondary-hover: #1976d2;
+  --btn-warning: #ff9800;
+  --btn-warning-hover: #e68a00;
+  --message-text: #fff;
+}
+
+/* 暗黑主题 */
+[data-theme="dark"] {
+  --bg-gradient-start: #1a1a2e;
+  --bg-gradient-end: #16213e;
+  --text-primary: #e0e0e0;
+  --text-secondary: #b0b0b0;
+  --text-muted: #888;
+  --card-bg: rgba(30, 30, 50, 0.95);
+  --card-shadow: rgba(0, 0, 0, 0.5);
+  --board-bg: #b8964a;
+  --board-line: #6b5344;
+  --border-color: #333;
+  --btn-primary: #66bb6a;
+  --btn-primary-hover: #81c784;
+  --btn-secondary: #42a5f5;
+  --btn-secondary-hover: #64b5f6;
+  --btn-warning: #ffa726;
+  --btn-warning-hover: #ffb74d;
+  --message-text: #e0e0e0;
+}
+
+/* 基础样式 */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Microsoft YaHei', sans-serif;
+  background: linear-gradient(
+    135deg,
+    var(--bg-gradient-start) 0%,
+    var(--bg-gradient-end) 100%
+  );
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overscroll-behavior: none;
+  transition: background 0.3s ease;
+}
+
+#app {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  color: var(--message-text);
+  margin-bottom: 20px;
+  font-size: 2.5rem;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* 按钮样式 */
+.btn {
+  background: var(--btn-primary);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+.btn:hover {
+  background: var(--btn-primary-hover);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn-secondary {
+  background: var(--btn-secondary);
+}
+
+.btn-secondary:hover {
+  background: var(--btn-secondary-hover);
+}
+
+.btn-warning {
+  background: var(--btn-warning);
+}
+
+.btn-warning:hover {
+  background: var(--btn-warning-hover);
+}
+
+.btn-warning:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+/* 移动端适配 */
+@media screen and (max-width: 400px) {
+  h1 {
+    font-size: 1.6rem;
+    margin-bottom: 10px;
+  }
+}
+
+@media screen and (min-width: 400px) and (max-width: 500px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media screen and (min-width: 500px) and (max-width: 600px) {
+  h1 {
+    font-size: 2rem;
+  }
+}
+
+@media screen and (min-width: 600px) and (max-width: 768px) {
+  h1 {
+    font-size: 2.2rem;
+  }
+}
+
+/* 触摸设备优化 */
+@media (hover: none) and (pointer: coarse) {
+  .btn {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* 横屏模式 */
+@media screen and (max-height: 500px) and (orientation: landscape) {
+  :root {
+    --cell-size: 24px;
+    --piece-size: 20px;
+    --board-padding: 6px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+}
