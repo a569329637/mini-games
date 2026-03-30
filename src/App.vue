@@ -10,6 +10,9 @@
     <TicTacToeGame
       v-else-if="currentGame === 'tictactoe'"
     />
+    <SnakeGame
+      v-else-if="currentGame === 'snake'"
+    />
 
     <!-- 返回游戏选择按钮 -->
     <button
@@ -27,6 +30,7 @@ import { ref, onMounted } from 'vue';
 import GameSelector from '@/components/GameSelector.vue';
 import GomokuGame from '@/games/gomoku/GomokuGame.vue';
 import TicTacToeGame from '@/games/tictactoe/TicTacToeGame.vue';
+import SnakeGame from '@/games/snake/SnakeGame.vue';
 
 const currentGame = ref<string | null>(null);
 
