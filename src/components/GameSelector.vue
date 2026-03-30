@@ -36,6 +36,13 @@ const games: GameInfo[] = [
     icon: '⭕❌',
     component: 'TicTacToeGame',
   },
+  {
+    id: 'snake',
+    name: '贪吃蛇',
+    description: '经典贪吃蛇游戏，三种难度等你挑战',
+    icon: '🐍',
+    component: 'SnakeGame',
+  },
 ];
 
 const emit = defineEmits<{
